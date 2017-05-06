@@ -37,7 +37,11 @@ Issue на github: [rosbag: issue 819](https://github.com/ros/ros_comm/issues/81
 
 Далее все пути прописываются относительно того catkin_workspace, который был создан по инструкции.
 
-Дальше надо заменить папочку /src/ros_comm/rosbag на папочку rosbag в этом репозитории. Пересобрать такой командой:
+Дальше надо заменить папочку /src/ros_comm/rosbag на папочку rosbag в этом репозитории.
+ 
+_На самом деле, менялись всего три файла ([rosbag_main.py](https://github.com/Javanochka/C-Project-rosbag-create/blob/master/rosbag/src/rosbag/rosbag_main.py), [filter_node.cpp](https://github.com/Javanochka/C-Project-rosbag-create/blob/master/rosbag/src/filter_node.cpp), [CMakeLists.txt](https://github.com/Javanochka/C-Project-rosbag-create/blob/master/rosbag/CMakeLists.txt)), при желании можно заменить только их, а не всю папку._
+
+Пересобрать такой командой:
 ```
     $ ./src/catkin/bin/catkin_make_isolated -DCATKIN_WHITELIST_PACKAGES="rosbag"
     $ source /devel_isolated/setup.bash
