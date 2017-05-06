@@ -1,0 +1,5 @@
++ [Главная информация](https://github.com/Javanochka/C-Project-rosbag-create/wiki#rosbag-create-option-to-filter-for-topics-published-by-a-node)
++ [В чем же цель?](https://github.com/Javanochka/C-Project-rosbag-create/wiki#%D0%92-%D1%87%D0%B5%D0%BC-%D0%B6%D0%B5-%D1%86%D0%B5%D0%BB%D1%8C)
++ [Как решалось?](https://github.com/Javanochka/C-Project-rosbag-create/wiki#%D0%9A%D0%B0%D0%BA-%D1%80%D0%B5%D1%88%D0%B0%D0%BB%D0%BE%D1%81%D1%8C)
++ [Как собрать проект?](https://github.com/Javanochka/C-Project-rosbag-create/wiki#%D0%9A%D0%B0%D0%BA-%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
++ [Как тестировалось?](https://github.com/Javanochka/C-Project-rosbag-create/wiki#%D0%9A%D0%B0%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE%D1%81%D1%8C)
